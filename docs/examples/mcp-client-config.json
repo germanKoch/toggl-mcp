@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "toggl": {
+      "command": "uvx",
+      "args": ["toggl-mcp", "--transport", "stdio"],
+      "env": {
+        "TOGGL_API_TOKEN": "<your-api-token>"
+      }
+    }
+  }
+}
